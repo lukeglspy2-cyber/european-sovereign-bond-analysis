@@ -1,0 +1,6 @@
+Country,Files,Duplicate rows merged,Weekend rows excluded,Explicit missing yields,Valid observations,First date,Last date,Weekday coverage %,Min yield %,Max yield %,Latest yield %,Nov 20 source check (bp diff)
+France,1,0,41,0,1792.0,2020-01-01,2026-11-23,99.61,-0.381,5.082,4.786,0.0
+Italy,1,0,68,0,1792.0,2020-01-01,2026-11-23,99.61,0.454,4.984,4.348,0.0
+Belgium,1,0,42,0,1792.0,2020-01-01,2026-11-23,99.61,-0.433,4.449,4.253,0.0
+Germany,1,0,56,0,1790.0,2020-01-02,2026-11-23,99.5,-0.854,3.6434,3.2826,0.0
+Switzerland,1,0,0,0,1743.0,2020-01-03,2026-11-23,96.89,-1.03,1.623,0.545,0.0

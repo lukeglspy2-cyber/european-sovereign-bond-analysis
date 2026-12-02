@@ -1,0 +1,361 @@
+model,regime,target,n,status,small_sample,r2,adj_r2,first,last,ecb_change_days,snb_change_days
+Market,Long-term baseline,France,1549,ok,False,0.43265507946698845,0.43081663189559183,2020-01-06,2026-11-23,,
+Market,Long-term baseline,Italy,1549,ok,False,0.3285494716443845,0.326373676024308,2020-01-06,2026-11-23,,
+Market,Long-term baseline,Belgium,1549,ok,False,0.44326097659599173,0.4414568968053112,2020-01-06,2026-11-23,,
+Market,Long-term baseline,Germany,1549,ok,False,0.47059386037532935,0.46887835117369403,2020-01-06,2026-11-23,,
+Market,Long-term baseline,Switzerland,1549,ok,False,0.28232922034069996,0.28000365073713784,2020-01-06,2026-11-23,,
+Market,Long-term baseline,FR-DE,1549,ok,False,0.06850585816761001,0.06548740663866515,2020-01-06,2026-11-23,,
+Market,Long-term baseline,IT-DE,1549,ok,False,0.13045859267196214,0.12764089530537748,2020-01-06,2026-11-23,,
+Market,Long-term baseline,BE-DE,1549,ok,False,0.06169085490421755,0.05865031976132784,2020-01-06,2026-11-23,,
+Market,Long-term baseline,FR-CH,1549,ok,False,0.12006864426511288,0.11721727888684041,2020-01-06,2026-11-23,,
+Market,Long-term baseline,IT-CH,1549,ok,False,0.1467992251650323,0.14403447864904084,2020-01-06,2026-11-23,,
+Market,Long-term baseline,BE-CH,1549,ok,False,0.12197916238459305,0.11913398792699292,2020-01-06,2026-11-23,,
+Market,Long-term baseline,DE-CH,1549,ok,False,0.13326809619049007,0.13045950285345354,2020-01-06,2026-11-23,,
+Market,Pre-Trump administration,France,231,ok,False,0.5114168507548977,0.5005594474383399,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,Italy,231,ok,False,0.46396473402845606,0.45205283922908845,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,Belgium,231,ok,False,0.5145185685783147,0.5037300923244995,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,Germany,231,ok,False,0.5504874710087493,0.5404983036978326,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,Switzerland,231,ok,False,0.24514712509833114,0.228372616767183,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,FR-DE,231,ok,False,0.04195998047865024,0.02067020226706473,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,IT-DE,231,ok,False,0.1294448398128052,0.11009916958642318,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,BE-DE,231,ok,False,0.054310147725923796,0.03329481767538889,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,FR-CH,231,ok,False,0.20323147352370197,0.18552550626867315,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,IT-CH,231,ok,False,0.2314278918823679,0.2143485117019761,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,BE-CH,231,ok,False,0.21678997138924472,0.19938530408678357,2024-01-04,2025-01-17,,
+Market,Pre-Trump administration,DE-CH,231,ok,False,0.30192118705429927,0.2864083245443949,2024-01-04,2025-01-17,,
+Market,Tariff uncertainty,France,49,ok,True,0.5983413994559132,0.5516369110205543,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,Italy,49,ok,True,0.5571048463947132,0.5056054099289822,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,Belgium,49,ok,True,0.5890334270262356,0.5412466162153329,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,Germany,49,ok,True,0.6404650327708836,0.5986586412326143,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,Switzerland,49,ok,True,0.4608285273220415,0.39813417003390683,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,FR-DE,49,ok,True,0.18582007828575142,0.09114799436548993,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,IT-DE,49,ok,True,0.21469081779768862,0.12337579661137332,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,BE-DE,49,ok,True,0.20669744377574517,0.11445296049385512,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,FR-CH,49,ok,True,0.32138557615941055,0.24247692222445827,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,IT-CH,49,ok,True,0.27007548092190803,0.18520053684306015,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,BE-CH,49,ok,True,0.30220587313611125,0.22106702117519395,2025-01-22,2025-04-02,,
+Market,Tariff uncertainty,DE-CH,49,ok,True,0.4248651878248456,0.35798904687424626,2025-01-22,2025-04-02,,
+Market,Liberation Day shock,France,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,Italy,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,Belgium,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,Germany,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,Switzerland,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,FR-DE,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,IT-DE,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,BE-DE,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,FR-CH,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,IT-CH,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,BE-CH,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Liberation Day shock,DE-CH,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Market,Pre-Iran War,France,36,ok,True,0.30961243418782547,0.19454783988579638,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,Italy,36,ok,True,0.2184051609757075,0.08813935447165866,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,Belgium,36,ok,True,0.23409842489958776,0.10644816238285237,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,Germany,36,ok,True,0.3360398082227143,0.2253797762598333,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,Switzerland,36,ok,True,0.244070225505164,0.1180819297560246,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,FR-DE,36,ok,True,0.11687093045132368,-0.030317247806789016,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,IT-DE,36,ok,True,0.20840481972288516,0.07647228967669928,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,BE-DE,36,ok,True,0.1282287457646596,-0.017066463274563848,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,FR-CH,36,ok,True,0.1015111507881521,-0.04823699074715604,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,IT-CH,36,ok,True,0.07938593623767776,-0.07404974105604278,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,BE-CH,36,ok,True,0.07674727870775666,-0.07712817484095069,2026-01-05,2026-02-27,,
+Market,Pre-Iran War,DE-CH,36,ok,True,0.11425027242241514,-0.03337468217384898,2026-01-05,2026-02-27,,
+Market,Initial Iran War shock,France,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,Italy,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,Belgium,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,Germany,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,Switzerland,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,FR-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,IT-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,BE-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,FR-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,IT-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,BE-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Initial Iran War shock,DE-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Market,Post-war onset,France,171,ok,False,0.4685630042884079,0.4524588529032082,2026-03-02,2026-11-23,,
+Market,Post-war onset,Italy,171,ok,False,0.554386318265526,0.5408828733644813,2026-03-02,2026-11-23,,
+Market,Post-war onset,Belgium,171,ok,False,0.5021630891061215,0.4870771221093373,2026-03-02,2026-11-23,,
+Market,Post-war onset,Germany,171,ok,False,0.5426647347895392,0.5288060903892222,2026-03-02,2026-11-23,,
+Market,Post-war onset,Switzerland,171,ok,False,0.27155957993524116,0.24948562781206662,2026-03-02,2026-11-23,,
+Market,Post-war onset,FR-DE,171,ok,False,0.18300582943039545,0.15824843032222569,2026-03-02,2026-11-23,,
+Market,Post-war onset,IT-DE,171,ok,False,0.4096049307939451,0.39171417112103435,2026-03-02,2026-11-23,,
+Market,Post-war onset,BE-DE,171,ok,False,0.2253952706995559,0.20192240011469398,2026-03-02,2026-11-23,,
+Market,Post-war onset,FR-CH,171,ok,False,0.286827496265322,0.2652162082733621,2026-03-02,2026-11-23,,
+Market,Post-war onset,IT-CH,171,ok,False,0.4493570618614896,0.4326709122209287,2026-03-02,2026-11-23,,
+Market,Post-war onset,BE-CH,171,ok,False,0.32088480683241083,0.30030555855460517,2026-03-02,2026-11-23,,
+Market,Post-war onset,DE-CH,171,ok,False,0.3032257076635605,0.28211133516851694,2026-03-02,2026-11-23,,
+Market,Pre-acute French stress,France,57,ok,True,0.6818018900649252,0.6506059969340354,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,Italy,57,ok,True,0.7300678934959222,0.7036039614857184,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,Belgium,57,ok,True,0.6463668859328124,0.6116969727889705,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,Germany,57,ok,True,0.6286553411150377,0.5922490020086688,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,Switzerland,57,ok,True,0.3451032706724122,0.280897708973629,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,FR-DE,57,ok,True,0.32841010837621787,0.2625679621385921,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,IT-DE,57,ok,True,0.6990756440468437,0.669573256208299,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,BE-DE,57,ok,True,0.36568056951342465,0.30349239005395645,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,FR-CH,57,ok,True,0.5510054897888224,0.5069864201602755,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,IT-CH,57,ok,True,0.6692956850995281,0.636873693442619,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,BE-CH,57,ok,True,0.48981958196531294,0.43980189392269653,2026-03-02,2026-05-29,,
+Market,Pre-acute French stress,DE-CH,57,ok,True,0.3540526594873603,0.29072448884886615,2026-03-02,2026-05-29,,
+Market,Emerging French stress,France,71,ok,True,0.5444642212485724,0.5094230074984627,2026-06-01,2026-09-17,,
+Market,Emerging French stress,Italy,71,ok,True,0.5856804059799237,0.5538096679783793,2026-06-01,2026-09-17,,
+Market,Emerging French stress,Belgium,71,ok,True,0.5966278677102228,0.5655992421494707,2026-06-01,2026-09-17,,
+Market,Emerging French stress,Germany,71,ok,True,0.5255217578246405,0.48902343150345906,2026-06-01,2026-09-17,,
+Market,Emerging French stress,Switzerland,71,ok,True,0.35685627050596724,0.3073836759295032,2026-06-01,2026-09-17,,
+Market,Emerging French stress,FR-DE,71,ok,True,0.15347070542831542,0.08835306738433968,2026-06-01,2026-09-17,,
+Market,Emerging French stress,IT-DE,71,ok,True,0.43473377485638054,0.39125175753764063,2026-06-01,2026-09-17,,
+Market,Emerging French stress,BE-DE,71,ok,True,0.34041309101655026,0.2896756364793619,2026-06-01,2026-09-17,,
+Market,Emerging French stress,FR-CH,71,ok,True,0.3030612870159165,0.2494506167863717,2026-06-01,2026-09-17,,
+Market,Emerging French stress,IT-CH,71,ok,True,0.42807438242571305,0.3840801041507679,2026-06-01,2026-09-17,,
+Market,Emerging French stress,BE-CH,71,ok,True,0.395493639857211,0.348993150615458,2026-06-01,2026-09-17,,
+Market,Emerging French stress,DE-CH,71,ok,True,0.2075297638312794,0.146570514895224,2026-06-01,2026-09-17,,
+Market,Acute French stress,France,43,ok,True,0.32106458692651485,0.22931655813280072,2026-09-18,2026-11-23,,
+Market,Acute French stress,Italy,43,ok,True,0.4670397957086698,0.3950181464801117,2026-09-18,2026-11-23,,
+Market,Acute French stress,Belgium,43,ok,True,0.3438715992753085,0.2552055991773773,2026-09-18,2026-11-23,,
+Market,Acute French stress,Germany,43,ok,True,0.6528746338297102,0.605965800563455,2026-09-18,2026-11-23,,
+Market,Acute French stress,Switzerland,43,ok,True,0.2544561364844016,0.15370696573905052,2026-09-18,2026-11-23,,
+Market,Acute French stress,FR-DE,43,ok,True,0.2778885085621079,0.18030587458401437,2026-09-18,2026-11-23,,
+Market,Acute French stress,IT-DE,43,ok,True,0.3965653812923823,0.3150201625481096,2026-09-18,2026-11-23,,
+Market,Acute French stress,BE-DE,43,ok,True,0.25761555908167355,0.15729333733595374,2026-09-18,2026-11-23,,
+Market,Acute French stress,FR-CH,43,ok,True,0.2455614588145042,0.14361030460024804,2026-09-18,2026-11-23,,
+Market,Acute French stress,IT-CH,43,ok,True,0.3667872502137184,0.28121795970205876,2026-09-18,2026-11-23,,
+Market,Acute French stress,BE-CH,43,ok,True,0.20212389393827523,0.09430279852452872,2026-09-18,2026-11-23,,
+Market,Acute French stress,DE-CH,43,ok,True,0.4660040495068267,0.39384243457531687,2026-09-18,2026-11-23,,
+Lagged market,Long-term baseline,France,1530,ok,False,0.008816261549957849,0.005564346397562758,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,Italy,1530,ok,False,0.004453825757460894,0.0011875981516783485,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,Belgium,1530,ok,False,0.00727407371448574,0.004017098890714443,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,Germany,1530,ok,False,0.020258046967686072,0.017043670481359685,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,Switzerland,1530,ok,False,0.03192518373294695,0.02874908525438058,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,FR-DE,1530,ok,False,0.014482876738434958,0.011249552843219934,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,IT-DE,1530,ok,False,0.009543375470545068,0.006293845862508918,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,BE-DE,1530,ok,False,0.029515030380215745,0.026331024574376638,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,FR-CH,1530,ok,False,0.006682991500586599,0.003424077430706718,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,IT-CH,1530,ok,False,0.005453649335917965,0.0021907019912196235,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,BE-CH,1530,ok,False,0.008661213131661794,0.005408789290230365,2020-01-06,2026-11-23,,
+Lagged market,Long-term baseline,DE-CH,1530,ok,False,0.009692580101914539,0.006443540010385496,2020-01-06,2026-11-23,,
+Lagged market,Pre-Trump administration,France,229,ok,False,0.009584786732834694,-0.01262183239871617,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,Italy,229,ok,False,0.004897606515492203,-0.017414106342904967,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,Belgium,229,ok,False,0.0058215259660885366,-0.01646947120955966,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,Germany,229,ok,False,0.020791651178544424,-0.001163692965434393,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,Switzerland,229,ok,False,0.026214897380524516,0.004381150685020541,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,FR-DE,229,ok,False,0.01832363640061363,-0.0036870443975789424,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,IT-DE,229,ok,False,0.019076490468354468,-0.002917310193790046,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,BE-DE,229,ok,False,0.037344709546045296,0.015760510208512657,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,FR-CH,229,ok,False,0.0052173546984179975,-0.017087188918209373,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,IT-CH,229,ok,False,0.0036714074127095486,-0.01866779869911328,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,BE-CH,229,ok,False,0.005425339253906425,-0.016874541031880463,2024-01-04,2025-01-17,,
+Lagged market,Pre-Trump administration,DE-CH,229,ok,False,0.00364391367965633,-0.01869590888358008,2024-01-04,2025-01-17,,
+Lagged market,Tariff uncertainty,France,49,ok,True,0.022955204266256413,-0.09065465570278342,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,Italy,49,ok,True,0.05972413203826499,-0.049610271213099466,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,Belgium,49,ok,True,0.04385715072347751,-0.0673222503551878,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,Germany,49,ok,True,0.06580463013243532,-0.04282273845681628,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,Switzerland,49,ok,True,0.06593545749334384,-0.04267669861208123,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,FR-DE,49,ok,True,0.16137341059722043,0.0638586908992228,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,IT-DE,49,ok,True,0.10238015257141997,-0.0019942482923684945,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,BE-DE,49,ok,True,0.13315267654931695,0.0323564761480748,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,FR-CH,49,ok,True,0.033577749961880676,-0.07879693027510992,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,IT-CH,49,ok,True,0.028293417930294273,-0.08469571951967159,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,BE-CH,49,ok,True,0.04410881328529104,-0.0670413247047914,2025-01-20,2025-04-02,,
+Lagged market,Tariff uncertainty,DE-CH,49,ok,True,0.03952314778809196,-0.07216020712026938,2025-01-20,2025-04-02,,
+Lagged market,Liberation Day shock,France,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,Italy,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,Belgium,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,Germany,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,Switzerland,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,FR-DE,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,IT-DE,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,BE-DE,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,FR-CH,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,IT-CH,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,BE-CH,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Liberation Day shock,DE-CH,16,insufficient sample/variation,True,,,2025-04-03,2025-04-30,,
+Lagged market,Pre-Iran War,France,35,ok,True,0.2578063328285014,0.12984190745410518,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,Italy,35,ok,True,0.22949927472377651,0.09665432208994496,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,Belgium,35,ok,True,0.2835993124605355,0.1600819525399383,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,Germany,35,ok,True,0.2644615478826231,0.1376445733796272,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,Switzerland,35,ok,True,0.15687180131909384,0.011504870512041188,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,FR-DE,35,ok,True,0.15544073914796575,0.009827073483821946,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,IT-DE,35,ok,True,0.13100194580560232,-0.018825304917569508,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,BE-DE,35,ok,True,0.156627765931163,0.011218760057225663,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,FR-CH,35,ok,True,0.04847813353512542,-0.11557736068295621,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,IT-CH,35,ok,True,0.009914872726678792,-0.16078945956182467,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,BE-CH,35,ok,True,0.054530275250702864,-0.1084817462577965,2026-01-06,2026-02-27,,
+Lagged market,Pre-Iran War,DE-CH,35,ok,True,0.04734187409552448,-0.11690952692248846,2026-01-06,2026-02-27,,
+Lagged market,Initial Iran War shock,France,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,Italy,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,Belgium,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,Germany,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,Switzerland,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,FR-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,IT-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,BE-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,FR-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,IT-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,BE-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Initial Iran War shock,DE-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,,
+Lagged market,Post-war onset,France,169,ok,False,0.04046316047679066,0.01102951509264305,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,Italy,169,ok,False,0.02313725277532852,-0.006827862170213583,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,Belgium,169,ok,False,0.02381438346209208,-0.006129960603487916,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,Germany,169,ok,False,0.019176220040724945,-0.010910398976430757,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,Switzerland,169,ok,False,0.019142149054753088,-0.010945515084671786,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,FR-DE,169,ok,False,0.03786652568394011,0.008353228925778722,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,IT-DE,169,ok,False,0.03256316349064725,0.0028871869106057435,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,BE-DE,169,ok,False,0.027912446443726813,-0.0019061901684287452,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,FR-CH,169,ok,False,0.0480954598460569,0.01889593407446355,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,IT-CH,169,ok,False,0.03795960730613546,0.008449165812458581,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,BE-CH,169,ok,False,0.03956269821466407,0.010101431288733531,2026-03-02,2026-11-23,,
+Lagged market,Post-war onset,DE-CH,169,ok,False,0.02569995704184802,-0.004186547343371316,2026-03-02,2026-11-23,,
+Lagged market,Pre-acute French stress,France,55,ok,True,0.01061185123590902,-0.09034612312777357,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,Italy,55,ok,True,0.012822811378086718,-0.08790955480782259,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,Belgium,55,ok,True,0.01234145890294236,-0.08844002488247149,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,Germany,55,ok,True,0.019456582904063158,-0.08059886782001202,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,Switzerland,55,ok,True,0.05616108125194286,-0.04014901249785874,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,FR-DE,55,ok,True,0.019107581243189675,-0.08098348189526017,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,IT-DE,55,ok,True,0.037189128097228186,-0.0610568792397892,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,BE-DE,55,ok,True,0.030621081219453283,-0.06829513498264328,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,FR-CH,55,ok,True,0.04583278371011257,-0.05153121795212079,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,IT-CH,55,ok,True,0.04542170503705789,-0.05198424342854824,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,BE-CH,55,ok,True,0.06675206932269784,-0.028477311358659385,2026-03-02,2026-05-29,,
+Lagged market,Pre-acute French stress,DE-CH,55,ok,True,0.11448317090693017,0.024124310795392567,2026-03-02,2026-05-29,,
+Lagged market,Emerging French stress,France,71,ok,True,0.1043765120123159,0.03548239755172489,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,Italy,71,ok,True,0.06499091725035366,-0.006932858345772841,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,Belgium,71,ok,True,0.05499197616882623,-0.017700948741264044,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,Germany,71,ok,True,0.051921856125205945,-0.021007231865162845,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,Switzerland,71,ok,True,0.06439291575567052,-0.007576859955431781,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,FR-DE,71,ok,True,0.12343944669395568,0.05601171182426001,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,IT-DE,71,ok,True,0.08643343003220849,0.016159078496224555,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,BE-DE,71,ok,True,0.042210220147594235,-0.03146591676412913,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,FR-CH,71,ok,True,0.07877453883333041,0.007911041820509723,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,IT-CH,71,ok,True,0.060629009753264795,-0.011630297188791605,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,BE-CH,71,ok,True,0.04624544902471639,-0.027120285665690025,2026-06-01,2026-09-17,,
+Lagged market,Emerging French stress,DE-CH,71,ok,True,0.031487050862374355,-0.04301394522513524,2026-06-01,2026-09-17,,
+Lagged market,Acute French stress,France,43,ok,True,0.12575861597354598,0.0076178884024036275,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,Italy,43,ok,True,0.16742039027749,0.05490963220688061,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,Belgium,43,ok,True,0.11413759949598423,-0.005573535707261046,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,Germany,43,ok,True,0.04292284860563411,-0.08641190158279377,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,Switzerland,43,ok,True,0.10999438427763852,-0.010276644874031904,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,FR-DE,43,ok,True,0.1017744724288846,-0.019607355621266143,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,IT-DE,43,ok,True,0.151186759925242,0.03648226802324772,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,BE-DE,43,ok,True,0.08640704749745853,-0.03705145959747935,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,FR-CH,43,ok,True,0.09399848814427336,-0.028434148592986874,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,IT-CH,43,ok,True,0.1281878732963304,0.010375423741780465,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,BE-CH,43,ok,True,0.08073883812429516,-0.043485643210259495,2026-09-18,2026-11-23,,
+Lagged market,Acute French stress,DE-CH,43,ok,True,0.011708082913364337,-0.12184487885509987,2026-09-18,2026-11-23,,
+Market + policy,Long-term baseline,France,1549,ok,False,0.4333136878377851,0.43073951250674325,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,Italy,1549,ok,False,0.32991240744540984,0.32686853129493465,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,Belgium,1549,ok,False,0.4440562152727381,0.44153083792485304,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,Germany,1549,ok,False,0.4714120737471811,0.46901096051955626,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,Switzerland,1549,ok,False,0.28304559413282737,0.27978882525478044,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,FR-DE,1549,ok,False,0.06856434700548975,0.06433329601849314,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,IT-DE,1549,ok,False,0.13107195319109655,0.12712484330942075,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,BE-DE,1549,ok,False,0.06213279636513502,0.05787253002805248,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,FR-CH,1549,ok,False,0.12011659318756651,0.11611971852975522,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,IT-CH,1549,ok,False,0.14746112687509427,0.1435884648946436,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,BE-CH,1549,ok,False,0.12205047658552703,0.11806238660246315,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Long-term baseline,DE-CH,1549,ok,False,0.1334332361881837,0.1294968524460144,2020-01-06,2026-11-23,19.0,10.0
+Market + policy,Pre-Trump administration,France,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,Italy,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,Belgium,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,Germany,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,Switzerland,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,FR-DE,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,IT-DE,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,BE-DE,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,FR-CH,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,IT-CH,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,BE-CH,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Pre-Trump administration,DE-CH,231,insufficient sample/variation,False,,,2024-01-04,2025-01-17,4.0,4.0
+Market + policy,Tariff uncertainty,France,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,Italy,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,Belgium,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,Germany,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,Switzerland,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,FR-DE,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,IT-DE,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,BE-DE,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,FR-CH,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,IT-CH,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,BE-CH,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Tariff uncertainty,DE-CH,49,insufficient sample/variation,True,,,2025-01-22,2025-04-02,2.0,1.0
+Market + policy,Liberation Day shock,France,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,Italy,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,Belgium,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,Germany,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,Switzerland,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,FR-DE,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,IT-DE,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,BE-DE,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,FR-CH,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,IT-CH,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,BE-CH,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Liberation Day shock,DE-CH,17,insufficient sample/variation,True,,,2025-04-03,2025-04-30,1.0,0.0
+Market + policy,Pre-Iran War,France,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,Italy,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,Belgium,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,Germany,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,Switzerland,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,FR-DE,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,IT-DE,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,BE-DE,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,FR-CH,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,IT-CH,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,BE-CH,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Pre-Iran War,DE-CH,36,insufficient sample/variation,True,,,2026-01-05,2026-02-27,0.0,0.0
+Market + policy,Initial Iran War shock,France,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,Italy,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,Belgium,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,Germany,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,Switzerland,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,FR-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,IT-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,BE-DE,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,FR-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,IT-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,BE-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Initial Iran War shock,DE-CH,22,insufficient sample/variation,True,,,2026-03-02,2026-03-31,0.0,0.0
+Market + policy,Post-war onset,France,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,Italy,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,Belgium,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,Germany,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,Switzerland,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,FR-DE,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,IT-DE,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,BE-DE,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,FR-CH,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,IT-CH,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,BE-CH,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Post-war onset,DE-CH,171,insufficient sample/variation,False,,,2026-03-02,2026-11-23,2.0,0.0
+Market + policy,Pre-acute French stress,France,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,Italy,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,Belgium,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,Germany,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,Switzerland,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,FR-DE,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,IT-DE,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,BE-DE,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,FR-CH,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,IT-CH,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,BE-CH,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Pre-acute French stress,DE-CH,57,insufficient sample/variation,True,,,2026-03-02,2026-05-29,0.0,0.0
+Market + policy,Emerging French stress,France,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,Italy,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,Belgium,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,Germany,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,Switzerland,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,FR-DE,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,IT-DE,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,BE-DE,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,FR-CH,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,IT-CH,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,BE-CH,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Emerging French stress,DE-CH,71,insufficient sample/variation,True,,,2026-06-01,2026-09-17,2.0,0.0
+Market + policy,Acute French stress,France,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,Italy,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,Belgium,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,Germany,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,Switzerland,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,FR-DE,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,IT-DE,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,BE-DE,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,FR-CH,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,IT-CH,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,BE-CH,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0
+Market + policy,Acute French stress,DE-CH,43,insufficient sample/variation,True,,,2026-09-18,2026-11-23,0.0,0.0

@@ -1,0 +1,31 @@
+comparison,before_regime,after_regime,n_before,n_after,country_a,country_b,before_corr,after_corr,delta_corr
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,France,Italy,0.9378347119471618,0.9297315094327208,-0.008103202514441077
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,France,Belgium,0.9707975362231491,0.97043281980918,-0.0003647164139691794
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,France,Germany,0.9029012733995012,0.717269523377185,-0.18563175002231624
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,France,Switzerland,0.5965963273307378,0.39015461093193793,-0.20644171639879982
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,Italy,Belgium,0.9272710565640053,0.8552415278524425,-0.07202952871156287
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,Italy,Germany,0.8511255454513764,0.48582520108078964,-0.3653003443705868
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,Italy,Switzerland,0.5488872511608284,0.26946838515730653,-0.27941886600352184
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,Belgium,Germany,0.9314890663860808,0.8324793885750141,-0.09900967781106662
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,Belgium,Switzerland,0.6158411279114203,0.46595928503601375,-0.14988184287540657
+Tariff shock,Pre-Trump administration,Liberation Day shock,253,17,Germany,Switzerland,0.698411917142529,0.6963633423833344,-0.0020485747591946213
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,France,Italy,0.7583302648987064,0.9825583708478982,0.22422810594919185
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,France,Belgium,0.9520429701745057,0.9879090900101832,0.03586611983567756
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,France,Germany,0.7818679494001415,0.9711618045423331,0.18929385514219166
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,France,Switzerland,0.43815711568459526,0.7622151550853208,0.32405803940072553
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,Italy,Belgium,0.8222841416546346,0.9895464055290375,0.1672622638744029
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,Italy,Germany,0.8199233275499364,0.9356022977944903,0.11567897024455398
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,Italy,Switzerland,0.4899742867133747,0.7441222538417257,0.254147967128351
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,Belgium,Germany,0.8529982797046797,0.9483151743783941,0.0953168946737144
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,Belgium,Switzerland,0.47227517178867157,0.7655515427639126,0.293276370975241
+Initial war shock,Pre-Iran War,Initial Iran War shock,40,22,Germany,Switzerland,0.5122262639630497,0.7483447221865815,0.23611845822353184
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,France,Italy,0.9354031105238058,0.9336181904210177,-0.001784920102788079
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,France,Belgium,0.9204460174997129,0.9296429179214795,0.009196900421766574
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,France,Germany,0.9166248066478367,0.48633742990427875,-0.430287376743558
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,France,Switzerland,0.6587646179769963,0.3055946147615361,-0.35317000321546016
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,Italy,Belgium,0.9647307753922659,0.9168179224555226,-0.0479128529367433
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,Italy,Germany,0.9509058536162484,0.6017400722357813,-0.34916578138046706
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,Italy,Switzerland,0.6756223345763761,0.4414570575603888,-0.23416527701598733
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,Belgium,Germany,0.946526613259632,0.6092490009994302,-0.3372776122602018
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,Belgium,Switzerland,0.6713839962280803,0.4166280879624252,-0.25475590826565514
+French stress escalation,Pre-acute French stress,Acute French stress,60,47,Germany,Switzerland,0.6871909142077799,0.6817389347589133,-0.005451979448866551

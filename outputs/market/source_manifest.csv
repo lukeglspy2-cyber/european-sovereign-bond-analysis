@@ -1,0 +1,6 @@
+Country,File,SHA256,Provider page
+France,france.csv,027de4a27a58c0b8f5da542a62cc1dfbd298fd1755cbdbe44cec7a652a9a787a,https://www.investing.com/rates-bonds/france-10-year-bond-yield-historical-data
+Italy,italy.csv,240498ab342f60910ee27ae337311664ca6904129fa4c0f3732fea56280b925e,https://www.investing.com/rates-bonds/italy-10-year-bond-yield-historical-data
+Belgium,belgium.csv,f99f282883ec7331cc1bc26fff873522bb209a70f957a7c77b8fb0e050f05d89,https://www.investing.com/rates-bonds/belguim-10-year-bond-yield-historical-data
+Germany,germany.csv,eb9c8ec82176a9a24f2a6d1199248428888db34bc03692c5dbebca84983edf95,https://www.investing.com/rates-bonds/germany-10-year-bond-yield-historical-data
+Switzerland,switzerland.csv,d3be70e94f8b115972b7b1bccc7ab99157c4df2fd7682783b04553645fe89281,https://www.investing.com/rates-bonds/switzerland-10-year-bond-yield-historical-data

@@ -1,0 +1,2 @@
+nav,risk_budget_pct,fixed_dv01_per_leg,duration_assumption,round_trip_notional_bp_per_leg,short_borrow_annual_bp,long_funding_markup_annual_bp,demo
+1000000.0,1.0,100.0,8.0,2.0,25.0,25.0,False
