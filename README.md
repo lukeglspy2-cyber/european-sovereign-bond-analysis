@@ -4,6 +4,8 @@
 
 An empirical investigation of how five European sovereign bond markets co-move across tariff, geopolitical and fiscal stress regimes. The project compares Germany and Switzerland as alternative long legs for hypothetical sovereign relative-value positions.
 
+**Interactive Research Dashboard:** [Launch Streamlit Application](https://european-sovereign-bond-stress.streamlit.app/)
+
 ### Research scope
 
 Historical snapshot: January 2020–November 23, 2026; 1,743 aligned yield dates and 1,704 aligned daily yield changes. The dashboard uses the frozen local snapshot, not a live feed.
