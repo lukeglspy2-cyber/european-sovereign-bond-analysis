@@ -1,0 +1,1 @@
+Put your five English-language Investing.com daily historical yield CSV exports here: france.csv, italy.csv, belgium.csv, germany.csv, switzerland.csv. If the website limits date ranges, use france_2020.csv, france_2021.csv, etc. Preserve original values and headers. Do not commit vendor data to a public repo unless licensed.
